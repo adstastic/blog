@@ -13,6 +13,6 @@
   "response_types": [
     "code"
   ],
-  "scope": "atproto blob:image/* repo:blue.irc.media?action=create repo:app.bsky.feed.post repo:at.freeq.deviceKey?action=create repo:at.freeq.agentKey?action=create transition:generic",
+  "scope": "atproto repo:at.freeq.deviceKey?action=create repo:at.freeq.agentKey?action=create",
   "token_endpoint_auth_method": "none"
 }
