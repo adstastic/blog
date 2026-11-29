@@ -1,0 +1,18 @@
+{
+  "application_type": "web",
+  "client_id": "https://adim.in/freeq/client-metadata.json",
+  "client_name": "freeq",
+  "dpop_bound_access_tokens": true,
+  "grant_types": [
+    "authorization_code",
+    "refresh_token"
+  ],
+  "redirect_uris": [
+    "https://freeq.tail2463f.ts.net/auth/callback"
+  ],
+  "response_types": [
+    "code"
+  ],
+  "scope": "atproto repo:at.freeq.deviceKey?action=create repo:at.freeq.agentKey?action=create",
+  "token_endpoint_auth_method": "none"
+}
